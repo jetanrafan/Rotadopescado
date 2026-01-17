@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center"
+    android:background="#E0F7FA">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rota do Pescado e Marisco"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#006064"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btnProdutos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Produtos"/>
+
+    <Button
+        android:id="@+id/btnSobre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sobre a Empresa"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btnContato"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Contato"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>
